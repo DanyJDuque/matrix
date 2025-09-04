@@ -3,7 +3,7 @@ package lineal
 import (
 	"fmt"
 
-	"github.com/ncostamagna/matrix/matrix"
+	"github.com/DanyJDuque/matrix/matrix"
 )
 
 type LinearRegression struct {
