@@ -5,6 +5,7 @@ import (
 	"math"
 )
 
+// New
 func New(v ...[]float64) *Matrix {
 	m := Matrix{}
 	m.Set(v)

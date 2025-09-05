@@ -6,6 +6,7 @@ import (
 	"github.com/DanyJDuque/matrix/matrix"
 )
 
+// LinearRegression
 type LinearRegression struct {
 	Input        matrix.Matrix
 	Target       matrix.Matrix
